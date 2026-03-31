@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    body.godark{
+        color: aliceblue;
+        background-color: black;
+    }
+</style>
+</head>
+<body>
+  <h1>The Panda world !</h1> 
+  <p id="story">The panda was walking to find his favourite bamboo</p> 
+  <button onclick=" godark()">see panda mood</button>
+  <div class="text">type your name if you want panda to know you-
+   <input type="text" id="name"> </div>
+  <button onclick="typeandscream()">do not click</button>
+  <button onclick="talk()">talk to panda</button>
+
+  <script>
+function typeandscream() {
+    var personname= document.getElementById("name").value;
+    alert ("bro panda is super shy" + personname );
+   }
+   function godark(){
+    document.body.className="godark"
+   }
+   function talk(){
+    document.getElementById("story").innerHTML= "do not tell me that you know my secret from the alert "
+   }
+  </script>
+</body>
+</html>
